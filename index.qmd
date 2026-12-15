@@ -12,6 +12,14 @@ format:
 filters:
   - custom-callouts
 callout-appearance: simple
+pagetitle: "ggtime: Visualizing time with a grammar of temporal graphics"
+date: 2025-08-05
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "JSM 2025"
+  event-place: "Nashville, TN, USA"
+slides-hub:
+  slug: jsm2025
 ---
 
 ## {}
