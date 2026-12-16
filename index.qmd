@@ -18,7 +18,8 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "JSM 2025"
   event-place: "Nashville, TN, USA"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: jsm2025
 ---
 
